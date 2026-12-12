@@ -7,8 +7,8 @@ runs.
 
 Built by **Amer Karim**.
 
-- Live page: https://amerkarim114-hab.github.io/Amer-Karim-Complex-Numbers/
-- Source: https://github.com/amerkarim114-hab/Amer-Karim-Complex-Numbers
+- Live page: https://amerkarimhamdy.github.io/Amer-Karim-Complex-Numbers/
+- Source: https://github.com/amerkarimhamdy/Amer-Karim-Complex-Numbers
 
 ## What it accepts
 
