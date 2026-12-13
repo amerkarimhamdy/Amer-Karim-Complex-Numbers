@@ -1,5 +1,8 @@
 # Amer Karim - Complex Numbers
 
+The page is Arabic throughout: heading, labels, hints, the result rows and every refusal message.
+The numbers and the algebra stay Latin, inside left-to-right spans.
+
 The Thanawiya complex numbers chapter as a working page: parsing what a student actually types,
 addition, subtraction, multiplication, division, conjugate, modulus and argument, polar form, powers by
 de Moivre and every n-th root. Every number on the page comes from `lib.js`, the file the test suite
